@@ -1,0 +1,8 @@
+text,label,clean_text,url_count,suspicious
+"Click here to verify your account http://fake.com",phishing,click here to verify your account URL,1,1
+"Meeting scheduled at 3 PM tomorrow",safe,meeting scheduled at NUMBER pm tomorrow,0,0
+"You won a lottery! claim now",phishing,you won a lottery claim now,0,1
+"Your bank password has expired, update immediately",phishing,your bank password has expired update immediately,0,1
+"Lunch at noon works for me",safe,lunch at noon works for me,0,0
+"Urgent: confirm your account details now",phishing,urgent confirm your account details now,0,1
+"Quarterly review documents attached",safe,quarterly review documents attached,0,0
