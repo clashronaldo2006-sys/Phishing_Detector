@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 *.pkl
+!models/*.pkl
 .env
 .vscode/
 .DS_Store
